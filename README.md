@@ -38,3 +38,4 @@ Railway avtomatik deploy qiladi.
 - Ma'lumotlar uchun PostgreSQL qo'shishni tavsiya qilamiz
 # AksiyaBot
 # AksiyaBot
+# AksiyaBot
