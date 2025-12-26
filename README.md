@@ -37,3 +37,4 @@ Railway avtomatik deploy qiladi.
 - Excel fayllar Railway'da saqlanmaydi (restart bo'lsa yo'qoladi)
 - Ma'lumotlar uchun PostgreSQL qo'shishni tavsiya qilamiz
 # AksiyaBot
+# AksiyaBot
